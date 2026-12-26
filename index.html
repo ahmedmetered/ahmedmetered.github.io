@@ -266,6 +266,15 @@ a.frame-link:hover img{filter:brightness(1.04)}
 .oss-row .i{width:24px;height:24px;margin-top:4px;transition:transform .3s var(--ease)}
 .oss-row:hover .i{transform:translate(4px,-4px)}
 @media(max-width:700px){.oss-row{grid-template-columns:1fr 24px}.oss-row h3{grid-column:1}.oss-row>div{grid-column:1}.oss-row .i{grid-row:1;grid-column:2}}
+.oss-also{margin-top:clamp(40px,4.5vw,60px);font-family:var(--display);font-size:clamp(22px,2vw,27px);line-height:1.1;font-weight:700;letter-spacing:-.018em;color:var(--b-ink)}
+.oss-mini{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px)}
+.oss-mini a{display:grid;grid-template-columns:minmax(0,1fr) 20px;gap:4px 16px;padding:14px 0;color:var(--b-ink)}
+.oss-mini a:hover{text-decoration:none}
+.oss-mini strong{font-size:17px;line-height:1.3;font-weight:700}
+.oss-mini span{grid-column:1;color:var(--b-mute);font-size:15.5px;line-height:1.5}
+.oss-mini .i{grid-row:1;grid-column:2;width:18px;height:18px;margin-top:2px;transition:transform .3s var(--ease)}
+.oss-mini a:hover .i{transform:translate(3px,-3px)}
+@media(max-width:700px){.oss-mini{grid-template-columns:minmax(0,1fr)}}
 .oss-more{margin-top:32px}
 .sites .frame{transform:none;will-change:auto;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.14),0 26px 50px -26px rgba(0,0,0,.6)}
 .sites-intro{max-width:62ch;margin-top:clamp(28px,4vw,48px)}
@@ -717,16 +726,6 @@ footer{--f-bg:var(--ink);--f-ink:var(--bg);margin-top:clamp(72px,9vw,120px);back
           <div><p class="band-lead">For finance teams who match Stripe payouts to bank statements by hand.</p><p class="band-body">It reconciles Stripe payouts with Wise, Revolut and Mercury exports across currencies, recognises transfers between your own accounts, and sends every unclear case to a person with the reason written out.</p></div>
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
         </a>
-        <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anyrea">
-          <h3>anyrea</h3>
-          <div><p class="band-lead">For anyone who needs to understand an app without its source.</p><p class="band-body">A bridge that lets the AI agent you already use drive the open-source rea CLI across binaries, Electron apps, .NET assemblies and websites.</p></div>
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
-        </a>
-        <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anyaudit">
-          <h3>anyaudit</h3>
-          <div><p class="band-lead">For developers who want a code review they can trust.</p><p class="band-body">It detects the stack, applies 33 review lenses, and checks every finding against the actual code before it reports it.</p></div>
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
-        </a>
         <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/full-audit">
           <h3>full-audit</h3>
           <div><p class="band-lead">For anyone about to launch an app or a site.</p><p class="band-body">It runs twelve skills across security, code, design, SEO and AI search, ending with a check in a real browser. Every finding is verified and merged into one ranked list, and nothing changes until you choose what to fix.</p></div>
@@ -742,22 +741,19 @@ footer{--f-bg:var(--ink);--f-ink:var(--bg);margin-top:clamp(72px,9vw,120px);back
           <div><p class="band-lead">For showing an app that only runs on your computer.</p><p class="band-body">It puts a local app online through a temporary Cloudflare link. Before opening one, it tells you what will be public and checks for data leaks.</p></div>
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
         </a>
-        <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anyblueprint">
-          <h3>anyblueprint</h3>
-          <div><p class="band-lead">For anyone starting a project and wanting the plan before the code.</p><p class="band-body">It writes the specification, implementation plan, task list and branding first, then a single-shot prompt to build from.</p></div>
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
-        </a>
-        <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anydiagram">
-          <h3>anydiagram</h3>
-          <div><p class="band-lead">For developers joining a codebase they did not write.</p><p class="band-body">It maps a codebase into layered Mermaid diagrams, each one citing the source files it came from, and updates them instead of regenerating.</p></div>
-          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
-        </a>
-        <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/cvhtml2doc">
-          <h3>cvhtml2doc</h3>
-          <div><p class="band-lead">For anyone whose CV has to look exactly like the design.</p><p class="band-body">It rebuilds a CV in HTML, prints it to a pixel-close PDF, keeps an editable DOCX alongside, and checks the match with numbers instead of eyeballing.</p></div>
+        <a class="oss-row fade" target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anyrea">
+          <h3>anyrea</h3>
+          <div><p class="band-lead">For anyone who needs to understand an app without its source.</p><p class="band-body">A bridge that lets the AI agent you already use drive the open-source rea CLI across binaries, Electron apps, .NET assemblies and websites.</p></div>
           <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg>
         </a>
       </div>
+      <h3 class="oss-also fade">Also open source</h3>
+      <ul class="oss-mini fade">
+        <li><a target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anyaudit"><strong>anyaudit</strong><span>Code review that checks every finding against the code.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anyblueprint"><strong>anyblueprint</strong><span>The spec, plan and task list, written before the code.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://github.com/ahmedmetered/anydiagram"><strong>anydiagram</strong><span>Codebase diagrams that cite their source files.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></a></li>
+        <li><a target="_blank" rel="noopener" href="https://github.com/ahmedmetered/cvhtml2doc"><strong>cvhtml2doc</strong><span>One CV design as HTML, PDF and editable DOCX.</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></a></li>
+      </ul>
       <div class="band-links oss-more fade"><a class="pill" target="_blank" rel="noopener" href="https://github.com/ahmedmetered?tab=repositories">All repositories on GitHub<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></a></div>
     </div>
   </section>
@@ -957,20 +953,17 @@ var IT = {
   "It reconciles Stripe payouts with Wise, Revolut and Mercury exports across currencies, recognises transfers between your own accounts, and sends every unclear case to a person with the reason written out.": "Riconcilia i payout Stripe con gli export di Wise, Revolut e Mercury in più valute, riconosce i trasferimenti tra i tuoi conti e manda ogni caso dubbio a una persona, con il motivo scritto.",
   "For anyone who needs to understand an app without its source.": "Per chi deve capire un'app senza il suo codice sorgente.",
   "A bridge that lets the AI agent you already use drive the open-source rea CLI across binaries, Electron apps, .NET assemblies and websites.": "Un ponte che permette all'agente AI che usi già di pilotare la CLI open source rea su binari, app Electron, assembly .NET e siti web.",
-  "For developers who want a code review they can trust.": "Per gli sviluppatori che vogliono una code review di cui fidarsi.",
-  "It detects the stack, applies 33 review lenses, and checks every finding against the actual code before it reports it.": "Rileva lo stack, applica 33 lenti di revisione e verifica ogni problema sul codice reale prima di segnalarlo.",
   "For anyone about to launch an app or a site.": "Per chi sta per lanciare un'app o un sito.",
   "It runs twelve skills across security, code, design, SEO and AI search, ending with a check in a real browser. Every finding is verified and merged into one ranked list, and nothing changes until you choose what to fix.": "Esegue dodici skill su sicurezza, codice, design, SEO e ricerca AI, con un controllo finale in un browser vero. Ogni problema viene verificato e unito in un'unica lista in ordine di gravità, e non cambia nulla finché non scegli cosa correggere.",
   "For anyone who wants AI assistants to read their site correctly.": "Per chi vuole che gli assistenti AI leggano bene il proprio sito.",
   "It checks whether ChatGPT, Claude, Perplexity and Google's AI answers can reach a site, read it and quote the right facts. It works before launch too, and it is the AI search step of full-audit.": "Controlla se ChatGPT, Claude, Perplexity e le risposte AI di Google riescono a raggiungere un sito, leggerlo e citarne i dati giusti. Funziona anche prima del lancio ed è il passaggio di full-audit dedicato alla ricerca AI.",
   "For showing an app that only runs on your computer.": "Per mostrare un'app che gira solo sul tuo computer.",
   "It puts a local app online through a temporary Cloudflare link. Before opening one, it tells you what will be public and checks for data leaks.": "Mette online un'app locale con un link Cloudflare temporaneo. Prima di aprirlo, ti dice cosa diventerà pubblico e controlla che non ci siano fughe di dati.",
-  "For anyone starting a project and wanting the plan before the code.": "Per chi avvia un progetto e vuole il piano prima del codice.",
-  "It writes the specification, implementation plan, task list and branding first, then a single-shot prompt to build from.": "Scrive prima la specifica, il piano di implementazione, l'elenco dei task e il branding, poi un unico prompt da cui costruire.",
-  "For developers joining a codebase they did not write.": "Per gli sviluppatori che entrano in un codebase scritto da altri.",
-  "It maps a codebase into layered Mermaid diagrams, each one citing the source files it came from, and updates them instead of regenerating.": "Mappa un codebase in diagrammi Mermaid a livelli, ognuno con i file sorgente da cui deriva, e li aggiorna invece di rigenerarli.",
-  "For anyone whose CV has to look exactly like the design.": "Per chi ha un CV che deve essere identico al design.",
-  "It rebuilds a CV in HTML, prints it to a pixel-close PDF, keeps an editable DOCX alongside, and checks the match with numbers instead of eyeballing.": "Ricostruisce un CV in HTML, lo stampa in un PDF fedele al pixel, tiene accanto un DOCX modificabile e verifica la corrispondenza con i numeri invece che a occhio.",
+  "Also open source": "Altri progetti open source",
+  "Code review that checks every finding against the code.": "Code review che verifica ogni problema sul codice.",
+  "The spec, plan and task list, written before the code.": "Specifica, piano ed elenco dei task, scritti prima del codice.",
+  "Codebase diagrams that cite their source files.": "Diagrammi di un codebase che citano i file sorgente.",
+  "One CV design as HTML, PDF and editable DOCX.": "Un solo design di CV in HTML, PDF e DOCX modificabile.",
   "All repositories on GitHub": "Tutti i repository su GitHub",
   /* Background */
   "Work": "Lavoro",
